@@ -1,8 +1,9 @@
 ---
 title: Extension compatibility model for Visual Studio
 description: Learn how API-version-based compatibility keeps VSIX extensions working across Visual Studio 2022 and Visual Studio 2026.
-ms.date: 01/09/2026
+ms.date: 11/30/2026
 ms.topic: concept-article
+ai-usage: ai-assisted
 ms.subservice: extensibility-integration
 author: tinaschrepfer
 ms.author: tinali
@@ -38,10 +39,19 @@ Visual Studio 2026 without republishing.
   or be removed and are not supported for production extensions or
   publishing to the Visual Studio Marketplace.
 
+Visual Studio 2026 version 18.12 introduces 18.x SDK versions, including
+new APIs for common controls and support for the unified settings
+experience. A payload that uses these APIs requires a compatible Visual
+Studio version. See the [extension compatibility announcement](https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/).
+
 ## Impact on existing extensions
 
-If your VSIX extension works in Visual Studio 2022, no changes are
-required for Visual Studio 2026. Visual Studio 2026:
+When users upgrade from Visual Studio 2022, the Visual Studio Installer
+can automatically carry forward installed VSIX extensions built against
+supported APIs. Test your extension in Visual Studio 2026, because
+unsupported API usage or behavioral changes can still cause problems.
+
+For compatible extensions, Visual Studio 2026:
 
 - Supports API version **17.x**.
 - Evaluates compatibility using **only the lower bound** of the
@@ -71,7 +81,26 @@ configured with a lower bound of 17.0 and no upper bound:
 ```
 
 This configuration allows the extension to run on both Visual Studio
-2022 and Visual Studio 2026 without modification.
+2022 and Visual Studio 2026 without modification when it uses supported
+APIs available in both versions.
+
+## Multiple SDK-targeted payloads per Marketplace entry
+
+Starting in Visual Studio 2026 version 18.12, you can publish multiple
+VSIX payloads under one Marketplace entry for Visual Studio 2022 and later.
+Each payload declares compatibility metadata, including its minimum API
+version and architecture. Visual Studio selects a compatible payload
+during installation and updates. API-version-based selection favors the
+highest compatible minimum API version. Earlier clients can use a
+different selection order, so test every supported configuration.
+
+For an extension that uses newer 18.x APIs while supporting earlier
+versions, use the `Microsoft.VisualStudio.Sdk.Build` project SDK and
+declare multiple Visual Studio targets in the project file's
+`TargetFrameworks`. The build produces a payload for each target. See
+[Create an extension with the Modern VSIX Project template](../visualstudio-extensibility/ship/create-vsix-with-project-sdk.md)
+and [Publish multiple VSIX payloads](../visualstudio-extensibility/ship/publish-multiple-payloads.md)
+for build and publishing guidance.
 
 ## Testing and troubleshooting
 
