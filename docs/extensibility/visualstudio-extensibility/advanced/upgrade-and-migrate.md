@@ -1,8 +1,9 @@
 ---
 title: Upgrade and migrate Visual Studio extensions
 description: Learn how to upgrade Visual Studio extensions for Visual Studio 2026 and incrementally migrate from the Visual Studio SDK (VSSDK) to VisualStudio.Extensibility.
-ms.date: 10/20/2026
+ms.date: 11/30/2026
 ms.topic: how-to
+ai-usage: ai-assisted
 ms.author: tinali
 author: tinaschrepfer
 manager: mijacobs
@@ -20,11 +21,15 @@ You don't need to change extensibility models just to support a newer Visual Stu
 
 Visual Studio 2022 extensions install and run on Visual Studio 2026 with minimal or no changes.
 
+### Extension carry-forward
+
+When users upgrade from Visual Studio 2022, the Visual Studio Installer can automatically carry forward installed VSIX extensions built against supported APIs. Unsupported API usage can prevent an extension from working in the new version. Test your extension and review the [breaking changes](#breaking-changes) even if it carries forward successfully.
+
 ### Install and test
 
 1. Install Visual Studio 2026.
-2. Open **Extensions** > **Manage Extensions** and find your extension.
-3. Test your extension to verify all features work correctly.
+1. Open **Extensions > Manage Extensions** and find your extension.
+1. Test your extension to verify all features work correctly.
 
 ### Breaking changes
 
@@ -57,6 +62,14 @@ For the complete list, see the [breaking changes page ↗](https://github.com/mi
 ### Theme color changes
 
 Visual Studio 2026 consolidates theme color tokens, see [Modernize theme colors](modernize-theme-colors.md). Theme migration does not require a new VSIX payload.
+
+### Build and publish multiple payloads
+
+Starting in Visual Studio 2026 version 18.12, you can build separate SDK-targeted VSIX payloads for an extension and publish them under one Marketplace entry for Visual Studio 2022 and later. This lets you use newer APIs in one payload while retaining a compatible payload for earlier versions.
+
+In the project file, use the `Microsoft.VisualStudio.Sdk.Build` project SDK and declare multiple Visual Studio targets in `TargetFrameworks`, such as `vs17_14;vs18_12`. The build produces a payload for each target. See [Create an extension with the Modern VSIX Project template](../ship/create-vsix-with-project-sdk.md) for project configuration and the [compatibility announcement](https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/) for a multi-target example.
+
+Upload the packages to the same Marketplace entry with the same VSIX ID rather than creating separate entries. Visual Studio selects a compatible payload during installation and updates using metadata such as the minimum API version and architecture. API-version-based selection favors the highest compatible minimum API version; selection order can differ for earlier clients, so test each supported version. For publishing requirements and selection details, see [Publish multiple VSIX payloads](../ship/publish-multiple-payloads.md).
 
 ## Migrate a VSIX project to the Visual Studio project SDK
 
