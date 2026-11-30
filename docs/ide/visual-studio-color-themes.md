@@ -18,7 +18,7 @@ Visual Studio offers a variety of color themes to personalize your development e
 
 Color themes are rooted in one of two base themes, Light and Dark. Specific color themes vary the colors of the borders and background areas which add tint to the basic Light or Dark theme.
 
-The editor color setting is separate from the IDE color theme. By default, it matches the overall IDE color theme, but you can choose a light or dark background for the editor independently of the IDE color theme. Go to **Tools** > **Editor Appearance** to modfy the editor setting. In addition to Light or Dark, you can also try the **Extra Contrast** options (**Light Extra Contrast** or **Dark Extra Constrast**) which can improve text contrast in the editor.
+The editor color setting is separate from the IDE color theme. By default, it matches the overall IDE color theme, but you can choose a light or dark background for the editor independently of the IDE color theme. Go to **Tools** > **Editor Appearance** to modify the editor setting. In addition to Light or Dark, you can also try the **Extra Contrast** options (**Light Extra Contrast** or **Dark Extra Contrast**) which can improve text contrast in the editor.
 
 To change your color theme:
 
