@@ -1,7 +1,7 @@
 ---
 title: Upgrade a Visual Studio extension
 description: Upgrade your Visual Studio extension for .NET or C++ to work with a newer version of Visual Studio, including running code in extensions and shared projects for multi-targeting.
-ms.date: 11/5/2025
+ms.date: 11/30/2026
 ms.topic: how-to
 author: tinaschrepfer
 ms.author: tinali
@@ -23,6 +23,10 @@ Since there are minimal breaking changes, upgrading your extension should be str
 >
 > For information about upgrading a Visual Studio 2019 extension to work with Visual Studio 2022 or Visual Studio 2026, switch to the Visual Studio 2022 version of this page by using the version dropdown, just above the table of contents.
 
+## Extension compatibility during upgrade
+
+When users upgrade from Visual Studio 2022, the Visual Studio Installer can automatically carry forward installed VSIX extensions built against supported APIs. Unsupported API usage can prevent an extension from working in the new version. Review the [breaking changes](#breaking-changes) and test your extension on each supported version.
+
 To install and test your extension:
 
 1. Install the latest [Visual Studio 2026](https://aka.ms/vs/download/?cid=learn-onpage-vs).
@@ -37,7 +41,13 @@ If your extension is an MSI, you might need to modify the installer to allow the
 
 :::image type="content" alt-text="Screenshot of Visual Studio Extension Manager." source="media/visualstudio/visual-studio-extension.png" lightbox="media/visualstudio/visual-studio-extension.png" :::
 
-For now, there are no instructions for creating extensions specifically for Visual Studio 2026. However, you can test and use Visual Studio 2022 extensions with Visual Studio 2026
+This article focuses on upgrading and testing existing extensions. For new extension development, see [Visual Studio extensibility](../visualstudio-extensibility/index.yml) and [Create an extension with the Modern VSIX Project template](../visualstudio-extensibility/ship/create-vsix-with-project-sdk.md).
+
+## Support multiple Visual Studio versions
+
+Starting in Visual Studio 2026 version 18.12, you can build SDK-targeted payloads for Visual Studio 2022 and later and publish them under one Marketplace entry. In the project file, declare multiple Visual Studio targets in `TargetFrameworks` using `Microsoft.VisualStudio.Sdk.Build` to produce a separate VSIX payload for each target. This differs from maintaining separate VSIX projects and listings, an approach that might still be needed for Visual Studio 2019 and earlier.
+
+Publish the packages with the same VSIX ID to the same entry, with the appropriate minimum API version and architecture for each payload. Visual Studio selects a compatible payload during installation and updates; earlier clients can use a different selection order. Test each supported version and see [Publish multiple VSIX payloads](../visualstudio-extensibility/ship/publish-multiple-payloads.md) for requirements and selection details.
 
 ## Breaking changes
 
@@ -340,7 +350,7 @@ You've added a Visual Studio 2022 target to your extension and tested it. Now yo
 
 Publishing your extension to [Visual Studio Marketplace](https://marketplace.visualstudio.com/) is a great way to get new users to find and install your extension. Whether your extension targets Visual Studio 2022 exclusively or targets older Visual Studio versions too, the Marketplace is there to support you.
 
-In the future, the Marketplace will allow you to upload multiple VSIXs to just one Marketplace listing. You can then upload your Visual Studio 2022-targeted VSIX and a VSIX for an earlier version of Visual Studio. Your users will automatically get the right VSIX for the Visual Studio version they've installed, when they're using the Visual Studio extension manager.
+For extensions supporting Visual Studio 2022 or later, Marketplace supports multiple VSIX payloads under one listing starting with Visual Studio 2026 version 18.12. Each payload declares compatibility metadata, including minimum API version and architecture. Visual Studio selects a compatible payload during installation and updates, although earlier clients can use a different selection order. Test each supported version. For details, see [Publish multiple VSIX payloads](../visualstudio-extensibility/ship/publish-multiple-payloads.md). This multiple-payload approach doesn't apply to payloads targeting Visual Studio 2019 or earlier.
 
 ### Custom installer
 
