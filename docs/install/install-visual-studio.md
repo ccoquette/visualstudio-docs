@@ -2,7 +2,7 @@
 title: Install Visual Studio and Choose Your Preferred Features
 titleSuffix: ''
 description: Learn how to install Visual Studio quickly. To reduce the installation footprint, choose your preferred features.
-ms.date: 09/09/2025
+ms.date: 11/30/2026
 ms.custom: vs-acquisition
 ms.topic: install-set-up-deploy
 helpviewer_keywords:
@@ -169,15 +169,15 @@ When you install Visual Studio 2026 or later, the installer provides options to 
   Start from scratch and manually choose the workloads and components you want to install.
   
 - **Migrate my configuration from this product version**  
-  Chose an existing Visual Studio instance (2022 or later) to copy workloads, SDKs, toolsets, settings, and extensions into your new Visual Studio environment.
+  Choose an existing Visual Studio instance (2022 or later) to copy workloads, SDKs, toolsets, and settings into your new Visual Studio environment. When you upgrade from Visual Studio 2022, the installer also carries forward compatible installed VSIX extensions.
 
 - **Import my configuration from a .vsconfig file**  
   Use a file that you or your team exported. Importing a `.vsconfig` file helps standardize development environments across multiple machines.
   Learn more: [Importing and exporting installation configurations](import-export-installation-configurations.md)
 
-#### Extensions, Settings, and Out-of-Support Components
+#### Extensions, settings, and out-of-support components
 
-- Only **[Marketplace](https://marketplace.visualstudio.com/) extensions** from a previous Visual Studio installation can be copied into Visual Studio. 
+- **Extensions** built against supported APIs can be carried forward during an upgrade from Visual Studio 2022. An incompatible extension might not be installed in the new version. Check for an updated compatible version and reinstall it if needed.
 - **Settings** are imported via a `.vssettings` file.
 - **Out-of-support workloads and components** 
 Some workloads or components are no longer supported in Visual Studio, the installer lets you choose whether to include or remove them during setup.
