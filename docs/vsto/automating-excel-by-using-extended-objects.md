@@ -16,8 +16,8 @@ helpviewer_keywords:
   - "automating Excel"
   - "host items [Office development in Visual Studio], Excel"
   - "controls [Office development in Visual Studio], Excel host controls"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

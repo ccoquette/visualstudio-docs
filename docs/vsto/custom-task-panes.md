@@ -21,8 +21,8 @@ helpviewer_keywords:
   - "custom task panes [Office development in Visual Studio]"
   - "task panes [Office development in Visual Studio], about custom task panes"
   - "custom task panes [Office development in Visual Studio], about custom task panes"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "Word [Office development in Visual Studio], text"
   - "text [Office development in Visual Studio]"
   - "documents [Office development in Visual Studio], text"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

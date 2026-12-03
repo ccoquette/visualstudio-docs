@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "server-side data access [Office development in Visual Studio]"
   - "data [Office development in Visual Studio], accessing on server"
   - "documents [Office development in Visual Studio], server-side data access"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

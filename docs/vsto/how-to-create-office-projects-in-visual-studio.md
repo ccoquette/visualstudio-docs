@@ -18,8 +18,8 @@ helpviewer_keywords:
   - "projects [Office development in Visual Studio], creating"
   - "document-level customizations [Office development in Visual Studio], creating"
   - "application-level add-ins [Office development in Visual Studio], creating projects"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "building blocks [Office development in Visual Studio]"
   - "Word [Office development in Visual Studio], creating documents"
   - "content controls [Office development in Visual Studio], adding to documents"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

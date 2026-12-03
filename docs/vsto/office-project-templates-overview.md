@@ -26,8 +26,8 @@ helpviewer_keywords:
   - "Visio [Office development in Visual Studio], project templates"
   - "Word projects in Visual Studio"
   - "Outlook [Office development in Visual Studio], project templates"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

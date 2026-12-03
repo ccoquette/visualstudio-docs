@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "data [Office development in Visual Studio], cache"
   - "data [Office development in Visual Studio], document-level solutions"
   - "document-level customizations [Office development in Visual Studio], data model"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "Ribbon [Office development in Visual Studio], dynamic menu"
   - "dynamic menus [Office development in Visual Studio]"
   - "Ribbon [Office development in Visual Studio], updating"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

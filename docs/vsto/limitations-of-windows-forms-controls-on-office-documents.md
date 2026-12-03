@@ -17,8 +17,8 @@ helpviewer_keywords:
   - "Toolbox [Office development in Visual Studio], unsupported controls"
   - "user controls [Office development in Visual Studio], grouping controls"
   - "Windows Forms controls [Office development in Visual Studio], Toolbox"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

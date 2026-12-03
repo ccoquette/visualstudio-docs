@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "<customizations> element"
   - "customizations element"
   - "application manifests [Office development in Visual Studio], <customizations> element"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "templates [Office development in Visual Studio], Visio"
   - "projects [Office development in Visual Studio], Visio"
   - "Office solutions [Office development in Visual Studio], Visio"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

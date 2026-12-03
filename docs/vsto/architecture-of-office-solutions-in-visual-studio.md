@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "Office development in Visual Studio, architecture"
   - "architecture [Office development in Visual Studio], solutions"
   - "Office applications [Office development in Visual Studio], architecture"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "vstoee.dll"
   - "application-level add-ins [Office development in Visual Studio], architecture"
   - "add-ins [Office development in Visual Studio], architecture"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

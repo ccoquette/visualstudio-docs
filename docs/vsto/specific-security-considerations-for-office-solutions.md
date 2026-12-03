@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "malicious code [Office development in Visual Studio]"
   - "Outlook object model guard [Office development in Visual Studio]"
   - "security [Office development in Visual Studio], troubleshooting"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

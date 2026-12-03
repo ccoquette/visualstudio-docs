@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "Visio [Office development in Visual Studio], adding Visio shapes"
   - "shapes [Office development in Visual Studio], adding Visio shapes"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

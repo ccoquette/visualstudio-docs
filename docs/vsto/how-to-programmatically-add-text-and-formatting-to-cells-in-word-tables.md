@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "text [Office development in Visual Studio], adding to Word tables"
   - "formatting [Office development in Visual Studio]"
   - "tables [Office development in Visual Studio], adding text and formatting"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

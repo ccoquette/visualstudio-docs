@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "permissions [Office development in Visual Studio"
   - "inclusion lists [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

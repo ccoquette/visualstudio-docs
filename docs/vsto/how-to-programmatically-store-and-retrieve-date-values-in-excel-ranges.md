@@ -16,8 +16,8 @@ helpviewer_keywords:
   - "dates, storing in Excel ranges"
   - "ranges, storing date values"
   - "date values"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

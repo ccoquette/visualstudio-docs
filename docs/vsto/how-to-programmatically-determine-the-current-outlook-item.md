@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "e-mail [Office development in Visual Studio], current item"
   - "SelectionChange event"
   - "Outlook [Office development in Visual Studio], current item"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

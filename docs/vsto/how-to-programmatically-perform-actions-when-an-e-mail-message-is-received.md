@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "NewMail event"
   - "mail items [Office development in Visual Studio], custom actions"
   - "e-mail [Office development in Visual Studio], custom actions"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

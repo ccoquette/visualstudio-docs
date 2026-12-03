@@ -22,8 +22,8 @@ helpviewer_keywords:
   - "Ribbon Designer [Office development in Visual Studio]"
   - "read-only properties"
   - "Ribbon [Office development in Visual Studio], shortcut keys"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

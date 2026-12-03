@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "Word [Office development in Visual Studio], dialog boxes"
   - "dialog boxes, Word"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

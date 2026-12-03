@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "workbooks, saving in XML format"
   - "workbooks, saving"
   - "workbooks, saving backup copies"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

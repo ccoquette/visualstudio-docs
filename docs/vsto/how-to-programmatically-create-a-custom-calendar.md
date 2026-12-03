@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "custom calendars [Office development in Visual Studio]"
   - "calendars [Office development in Visual Studio], custom"
   - "appointments [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

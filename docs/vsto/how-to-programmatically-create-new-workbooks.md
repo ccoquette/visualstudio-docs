@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "Excel [Office development in Visual Studio], creating workbooks"
   - "workbooks, creating"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

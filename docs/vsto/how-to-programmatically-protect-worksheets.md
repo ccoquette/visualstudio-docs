@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "documents [Office development in Visual Studio], document protection"
   - "document protection, adding to worksheets"
   - "worksheets, protecting"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

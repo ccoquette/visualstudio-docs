@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "data [Office development in Visual Studio], adding to worksheets"
   - "data binding, ListObject controls"
   - "worksheets, populating with data"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

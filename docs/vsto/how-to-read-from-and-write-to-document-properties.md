@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "documents [Office development in Visual Studio], properties"
   - "document properties [Office development in Visual Studio]"
   - "Excel [Office development in Visual Studio], document properties"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

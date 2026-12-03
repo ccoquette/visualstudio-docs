@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "document element"
   - "application manifests [Office development in Visual Studio], <document> element"
   - "<document> element"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

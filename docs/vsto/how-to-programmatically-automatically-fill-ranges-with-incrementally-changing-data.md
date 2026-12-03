@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "filling ranges automatically"
   - "ranges, automatically filling"
   - "workbooks, filling ranges"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

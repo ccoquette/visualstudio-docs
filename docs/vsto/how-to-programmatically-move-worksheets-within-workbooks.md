@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "worksheets, moving"
   - "workbooks, moving worksheets in"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

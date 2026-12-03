@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "debugging [Office development in Visual Studio], Outlook projects"
   - "Office projects [Office development in Visual Studio], debugging"
   - "Outlook [Office development in Visual Studio], projects"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

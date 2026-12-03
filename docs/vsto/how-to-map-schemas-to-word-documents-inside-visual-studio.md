@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "XML schemas [Office development in Visual Studio], mapping"
   - "mappings [Office development in Visual Studio], XML schemas to Word documents"
   - "Word [Office development in Visual Studio], mapping XML schemas"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

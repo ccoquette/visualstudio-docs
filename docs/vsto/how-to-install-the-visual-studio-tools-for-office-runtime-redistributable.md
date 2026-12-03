@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "Office runtime [Office development in Visual Studio]"
   - "installing Office development tools in Visual Studio"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "Outlook folders [Office development in Visual Studio], creating"
   - "Outlook folders [Office development in Visual Studio], custom"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 ms.subservice: office-development
 ---
 # Programmatically create custom folder items

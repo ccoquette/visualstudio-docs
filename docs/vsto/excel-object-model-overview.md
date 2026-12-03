@@ -15,8 +15,8 @@ helpviewer_keywords:
   - "objects [Office development in Visual Studio], Office object models"
   - "Excel object model"
   - "Office object models"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

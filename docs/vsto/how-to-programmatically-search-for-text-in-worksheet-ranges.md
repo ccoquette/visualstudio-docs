@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "worksheets, searching"
   - "text [Office development in Visual Studio], searching in worksheets"
   - "text searches, worksheets"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

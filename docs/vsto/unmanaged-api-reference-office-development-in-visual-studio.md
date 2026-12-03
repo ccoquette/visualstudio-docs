@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "Office development in Visual Studio, reference"
   - "Office development in Visual Studio, unmanaged API reference"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -20,8 +20,8 @@ helpviewer_keywords:
   - "VBA [Office development in Visual Studio], about VBA and document-level customizations"
   - "managed code [Office development in Visual Studio], Visual Basic for Applications and"
   - "document-level customizations [Office development in Visual Studio], Visual Basic for Applications and"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

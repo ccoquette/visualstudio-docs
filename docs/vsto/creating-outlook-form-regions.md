@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "form regions [Office development in Visual Studio]"
   - "form regions [Office development in Visual Studio], creating"
   - "Outlook [Office development in Visual Studio], form regions"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

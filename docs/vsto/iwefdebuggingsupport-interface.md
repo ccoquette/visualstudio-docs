@@ -8,8 +8,8 @@ dev_langs:
   - "CSharp"
 f1_keywords:
   - IWefDebuggingSupport
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

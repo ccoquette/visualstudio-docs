@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "Bookmark control, adding to documents"
   - "Create Bookmark Control dialog box"
   - "controls [Office development in Visual Studio], adding to documents"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

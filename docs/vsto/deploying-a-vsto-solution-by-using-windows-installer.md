@@ -15,8 +15,8 @@ helpviewer_keywords:
   - "ClickOnce deployment [Office development in Visual Studio], MSI"
   - "publishing Office solutions [Office development in Visual Studio], setup project"
   - "Office applications [Office development in Visual Studio], MSI"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

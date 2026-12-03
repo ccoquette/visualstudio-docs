@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "calculations, running in Excel"
   - "Excel [Office development in Visual Studio], running calculations programmatically"
   - "workbooks, running calculations"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

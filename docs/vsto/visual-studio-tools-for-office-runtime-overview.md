@@ -22,8 +22,8 @@ helpviewer_keywords:
   - "runtime [Office development in Visual Studio], about VSTO runtime"
   - "solution loader [Office development in Visual Studio]"
   - "runtime [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

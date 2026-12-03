@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "mappings [Office development in Visual Studio], XML schemas to Excel worksheets"
   - "Excel [Office development in Visual Studio], XML schemas"
   - "worksheets [Office development in Visual Studio], XML schemas"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

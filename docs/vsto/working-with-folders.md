@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "folders [Office development in Visual Studio]"
   - "e-mail [Office development in Visual Studio], folders"
   - "Outlook [Office development in Visual Studio], folders"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

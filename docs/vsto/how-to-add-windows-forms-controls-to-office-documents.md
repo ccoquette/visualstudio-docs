@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "Windows Forms controls [Office development in Visual Studio], adding"
   - "controls [Office development in Visual Studio], Windows Forms controls"
   - "documents [Office development in Visual Studio], Windows Forms controls"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

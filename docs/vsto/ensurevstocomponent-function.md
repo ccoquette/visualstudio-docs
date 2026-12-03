@@ -8,8 +8,8 @@ f1_keywords:
 dev_langs:
   - "VB"
   - "CSharp"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

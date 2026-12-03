@@ -27,8 +27,8 @@ helpviewer_keywords:
   - "Word [Office development in Visual Studio], host items"
   - "document-level customizations [Office development in Visual Studio], host items"
   - "Word [Office development in Visual Studio], host controls"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

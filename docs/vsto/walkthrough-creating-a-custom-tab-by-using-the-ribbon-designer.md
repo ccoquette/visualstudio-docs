@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "customizing the Ribbon, tabs"
   - "custom Ribbon, tabs"
   - "Custom tab [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---
