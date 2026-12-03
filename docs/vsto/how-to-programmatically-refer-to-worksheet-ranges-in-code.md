@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "worksheets, referring to ranges"
   - "referring to worksheet ranges"
   - "Excel [Office development in Visual Studio], referring to worksheet ranges"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

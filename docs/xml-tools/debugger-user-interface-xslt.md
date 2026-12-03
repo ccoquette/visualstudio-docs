@@ -3,8 +3,8 @@ title: XSLT debugger windows
 description: Learn about the XSLT debugger UI pieces that control XSLT-specific debugging behavior, including the Locals, Output, Breakpoints, Call Stack, and Watch windows.
 ms.date: 11/04/2016
 ms.topic: reference
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

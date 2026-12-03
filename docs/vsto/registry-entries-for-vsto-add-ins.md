@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "registry keys [Office development in Visual Studio]"
   - "application-level add-ins [Office development in Visual Studio], registry entries"
   - "registry entries [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: 'Workflow Designer: Add a new item to workflow project'
 description: Learn how you can add workflow activities, designers, and other familiar Visual Studio items to your project after you've created a workflow project.
 ms.date: 06/25/2018
 ms.topic: how-to
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

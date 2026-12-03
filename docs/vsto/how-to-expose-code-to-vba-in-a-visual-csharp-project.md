@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "VBA [Office development in Visual Studio], exposing code in document-level customizations"
   - "document-level customizations [Office development in Visual Studio], exposing code"
   - "exposing code to VBA"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

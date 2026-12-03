@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "Office documents [Office development in Visual Studio, tables"
   - "Word [Office development in Visual Studio], tables"
   - "documents [Office development in Visual Studio], tables"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

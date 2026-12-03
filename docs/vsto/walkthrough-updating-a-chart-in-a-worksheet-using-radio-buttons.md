@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "worksheets, updating using managed controls"
   - "controls [Office development in Visual Studio], updating worksheets"
   - "worksheets, using radio buttons"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "object models [Office development in Visual Studio], Word"
   - "objects [Office development in Visual Studio], Office object models"
   - "Office object models"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

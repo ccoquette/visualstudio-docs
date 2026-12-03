@@ -3,8 +3,8 @@ title: 'Walkthrough: Using XSLT IntelliSense'
 description: Learn how to use XSLT IntelliSense to auto-complete the values of some attributes by following the steps in this walkthrough.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

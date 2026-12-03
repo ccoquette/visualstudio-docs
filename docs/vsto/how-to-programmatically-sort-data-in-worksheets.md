@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "data [Office development in Visual Studio], sorting in worksheets"
   - "worksheets, sorting data"
   - "sorting data, in worksheets"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

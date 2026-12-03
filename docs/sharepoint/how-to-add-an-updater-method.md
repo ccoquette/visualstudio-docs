@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "Business Data Connectivity service [SharePoint development in Visual Studio], Updater"
   - "Business Data Connectivity service [SharePoint development in Visual Studio], updating entity instances"
   - "BDC [SharePoint development in Visual Studio], updating entity instances"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "globalizing [SharePoint development in Visual Studio]"
   - "localizing [SharePoint development in Visual Studio]"
   - "SharePoint development in Visual Studio, localizing"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

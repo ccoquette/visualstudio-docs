@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "check boxes, Word documents"
   - "documents [Office development in Visual Studio], check box controls"
   - "controls [Office development in Visual Studio], adding to documents"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

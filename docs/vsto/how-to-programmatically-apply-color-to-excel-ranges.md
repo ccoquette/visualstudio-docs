@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "formatting [Office development in Visual Studio]"
   - "color, Excel ranges"
   - "ranges, applying color"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

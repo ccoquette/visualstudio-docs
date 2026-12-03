@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "Office development in Visual Studio, creating solutions"
   - "solutions [Office development in Visual Studio], creating"
   - "Office project types in Visual Studio"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

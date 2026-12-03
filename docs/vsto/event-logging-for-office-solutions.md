@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "ClickOnce deployment [Office development in Visual Studio], event viewer"
   - "deploying applications [Office development in Visual Studio], event viewer"
   - "Office development in Visual Studio, event viewer"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

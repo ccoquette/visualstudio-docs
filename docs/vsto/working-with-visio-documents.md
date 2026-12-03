@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "Visio [Office development in Visual Studio], document common tasks"
   - "Office documents [Office development in Visual Studio, common tasks in Visio"
   - "documents [Office development in Visual Studio], common tasks in Visio"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

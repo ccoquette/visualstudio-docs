@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "certificates [Office development in Visual Studio], Office solutions"
   - "security [Office development in Visual Studio], signing Office solutions"
   - "signing manifests [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

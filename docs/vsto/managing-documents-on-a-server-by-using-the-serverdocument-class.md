@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "documents [Office development in Visual Studio], managing on server"
   - "Office documents [Office development in Visual Studio, managing on server"
   - "ServerDocument class, managing documents on server"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

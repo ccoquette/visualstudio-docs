@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "application manifests [Office development in Visual Studio], <entryPoint> element"
   - "<entryPoint> element"
   - "entryPoint element"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

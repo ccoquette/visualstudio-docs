@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "documents [Office development in Visual Studio], search options"
   - "Word, searching options"
   - "searching, Word options"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

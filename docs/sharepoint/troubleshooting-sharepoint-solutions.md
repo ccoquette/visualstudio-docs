@@ -15,8 +15,8 @@ dev_langs:
 helpviewer_keywords:
   - "SharePoint development in Visual Studio, troubleshooting"
   - "SharePoint development in Visual Studio, errors"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

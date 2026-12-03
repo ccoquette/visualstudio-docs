@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "rows [Office development in Visual Studio]"
   - "formatting [Office development in Visual Studio]"
   - "worksheets, changing formatting"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: Examine the content model of nodes
 description: Learn how to use the Content Model View in XML Schema Designer to examine the content model of the nodes in an XML schema.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

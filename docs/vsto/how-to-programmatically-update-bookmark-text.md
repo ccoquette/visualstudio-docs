@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "bookmarks, updating text"
   - "text [Office development in Visual Studio], updating in bookmarks"
   - "Bookmark control, updating contents"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

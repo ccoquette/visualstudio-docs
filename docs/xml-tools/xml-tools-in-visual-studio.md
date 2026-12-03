@@ -27,8 +27,8 @@ helpviewer_keywords:
 - XSD schemas
 - XSL, style sheets
 - XMLDataDocument class
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

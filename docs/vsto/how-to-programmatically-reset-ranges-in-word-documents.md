@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "documents [Office development in Visual Studio], resetting ranges"
   - "ranges, resetting in documents"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

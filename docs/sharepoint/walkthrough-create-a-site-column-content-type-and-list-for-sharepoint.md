@@ -16,8 +16,8 @@ helpviewer_keywords:
   - "SharePoint development in Visual Studio, list instances"
   - "SharePoint development in Visual Studio, fields"
   - "SharePoint development in Visual Studio, content types"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

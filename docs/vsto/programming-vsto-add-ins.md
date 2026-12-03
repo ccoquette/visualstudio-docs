@@ -28,8 +28,8 @@ helpviewer_keywords:
   - "ThisAddIn_Startup"
   - "application-level add-ins [Office development in Visual Studio], programming"
   - "ThisAddIn_Shutdown"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: 'Sample XSD File: Relationships'
 description: View the sample XSD file for a purchase order schema with annotations and documentation, that is used in various examples in the XSD Schema Designer documentation.
 ms.date: 11/04/2016
 ms.topic: sample
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

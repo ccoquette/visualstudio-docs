@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "ranges, replacing text in documents"
   - "documents [Office development in Visual Studio], inserting text"
   - "text [Office development in Visual Studio], replacing"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

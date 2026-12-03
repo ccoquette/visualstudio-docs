@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "Word [Office development in Visual Studio], displaying documents in print preview"
   - "documents [Office development in Visual Studio], displaying in print preview"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

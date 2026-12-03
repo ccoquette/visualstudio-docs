@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "application-level add-ins [Office development in Visual Studio], adding controls"
   - "controls [Office development in Visual Studio], adding to documents at run time"
   - "documents [Office development in Visual Studio], adding controls at run time"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

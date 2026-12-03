@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "actions panes [Office development in Visual Studio]"
   - "smart documents [Office development in Visual Studio]"
   - "user controls [Office development in Visual Studio], actions panes"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: "Workflow Designer - FinalState Activity Designer"
 description: Learn how you can use the FinalState designer to create a State that terminates a state machine instance.
 ms.date: 11/04/2016
 ms.topic: reference
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

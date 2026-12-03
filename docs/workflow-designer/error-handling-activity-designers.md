@@ -3,8 +3,8 @@ title: Workflow Designer - Error Handling Activity Designers
 description: Learn how you can use the Error Handling activity designers to manage error handling in Workflow Designer.
 ms.date: 11/04/2016
 ms.topic: reference
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

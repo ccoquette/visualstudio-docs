@@ -3,8 +3,8 @@ title: 'Workflow Designer - Use Breadcrumb Navigation'
 description: Learn how use breadcrumb navigation to access a child activity, navigate to an ancestor activity, or expand or collapse activities in place.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

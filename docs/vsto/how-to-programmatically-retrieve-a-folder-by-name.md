@@ -8,8 +8,8 @@ dev_langs:
   - "CSharp"
 helpviewer_keywords:
   - "Outlook folders [Office development in Visual Studio], retrieving by name"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

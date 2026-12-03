@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "NamedRange control, events"
   - "NamedRange control, data binding"
   - "NamedRange control"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

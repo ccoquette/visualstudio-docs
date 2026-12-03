@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "controls [Office development in Visual Studio], resizing"
   - "NamedRange control, resizing"
   - "ranges, resizing in Excel"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

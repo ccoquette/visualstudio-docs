@@ -3,8 +3,8 @@ title: "Workflow Designer - State Machine Activity Designers"
 description: Learn about the system-provided activity designers you can use to create and manage state machine workflows.
 ms.date: 11/04/2016
 ms.topic: reference
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

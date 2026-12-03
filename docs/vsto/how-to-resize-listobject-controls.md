@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "controls [Office development in Visual Studio], resizing"
   - "ListObject control, resizing"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

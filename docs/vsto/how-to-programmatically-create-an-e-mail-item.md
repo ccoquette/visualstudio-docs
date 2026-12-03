@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "e-mail [Office development in Visual Studio], creating"
   - "Outlook [Office development in Visual Studio], creating e-mail"
   - "mail items [Office development in Visual Studio], creating"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

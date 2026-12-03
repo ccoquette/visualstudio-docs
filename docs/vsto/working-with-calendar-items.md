@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "mail items [Office development in Visual Studio], calendars"
   - "calendars [Office development in Visual Studio], about calendars in Outlook"
   - "e-mail [Office development in Visual Studio], calendars"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

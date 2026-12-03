@@ -22,8 +22,8 @@ helpviewer_keywords:
   - "Office projects [Office development in Visual Studio], building"
   - "application development [Office development in Visual Studio], debugging"
   - "Office solutions [Office development in Visual Studio], debugging"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

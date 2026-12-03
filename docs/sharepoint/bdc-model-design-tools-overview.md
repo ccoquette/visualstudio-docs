@@ -19,8 +19,8 @@ helpviewer_keywords:
   - "Business Data Connectivity service [SharePoint development in Visual Studio], method details"
   - "BDC [SharePoint development in Visual Studio], BDC Explorer"
   - "BDC [SharePoint development in Visual Studio], designer"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

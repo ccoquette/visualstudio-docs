@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "loops, through found items in documents"
   - "documents [Office development in Visual Studio], searching"
   - "text [Office development in Visual Studio], searching in documents"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

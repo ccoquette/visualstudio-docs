@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "document-level customizations [Office development in Visual Studio], controls"
   - "controls [Office development in Visual Studio]"
   - "documents [Office development in Visual Studio], controls"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

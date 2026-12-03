@@ -11,8 +11,8 @@ dev_langs:
 helpviewer_keywords:
   - "SharePoint development in Visual Studio, URL picker"
   - "SharePoint development in Visual Studio, designer"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "WPF [Office development in Visual Studio]"
   - "toolbars [Office development in Visual Studio], customizing"
   - "Office applications [Office development in Visual Studio], UI customization"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

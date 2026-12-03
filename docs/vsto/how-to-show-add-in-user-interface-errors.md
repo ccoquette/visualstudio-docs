@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "errors [Office development in Visual Studio], user interface errors"
   - "user interfaces [Office development in Visual Studio], errors"
   - "application-level add-ins [Office development in Visual Studio], user interface errors"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

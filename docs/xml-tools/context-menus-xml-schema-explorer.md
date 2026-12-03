@@ -3,8 +3,8 @@ title: Context Menus in XML Schema Explorer
 description: Learn about the Context Menus in XML Schema Explorer that contain items for performing schema-specific searches and other operations.
 ms.date: 11/04/2016
 ms.topic: reference
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

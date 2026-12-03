@@ -6,8 +6,8 @@ ms.topic: how-to
 f1_keywords:
 - TypeBrowser.UI
 - ActivityTypeResolver.UI
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

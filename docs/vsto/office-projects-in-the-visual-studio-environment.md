@@ -37,8 +37,8 @@ helpviewer_keywords:
   - "Visual Studio, Office documents in"
   - "worksheets [Office development in Visual Studio]"
   - "VST.Designer.ExcelVST.Designer.Word"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

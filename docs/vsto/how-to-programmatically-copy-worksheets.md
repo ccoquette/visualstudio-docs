@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "worksheets, copying"
   - "Excel [Office development in Visual Studio], copying worksheets"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

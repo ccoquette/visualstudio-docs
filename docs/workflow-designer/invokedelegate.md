@@ -6,8 +6,8 @@ ms.topic: reference
 f1_keywords:
   - "InvokeDelegate Designer"
   - "System.Activities.Statements.InvokeDelegate.UI"
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ---
 # InvokeDelegate
 

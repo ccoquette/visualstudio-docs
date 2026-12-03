@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "data [Office development in Visual Studio], binding data"
   - "data binding [Office development in Visual Studio], Word"
   - "data [Office development in Visual Studio], simple binding data"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "worksheets, displaying text"
   - "text boxes, displaying text in worksheets"
   - "text [Office development in Visual Studio], text boxes"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: "Workflow Designer - Runtime Activity Designers"
 description: Learn how you can use Runtime activity designers to persist and terminate workflow activities in the Workflow Designer.
 ms.date: 11/04/2016
 ms.topic: reference
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

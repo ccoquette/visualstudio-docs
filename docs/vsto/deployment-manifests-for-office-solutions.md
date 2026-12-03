@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "deployment manifests [Office development in Visual Studio]"
   - "manifests [Office development in Visual Studio], deployment"
   - "Office development in Visual Studio, deployment manifests"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

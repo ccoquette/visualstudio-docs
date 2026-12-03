@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "SharePoint development in Visual Studio, browsing SharePoint sites"
   - "SharePoint development in Visual Studio, SharePoint Connections"
   - "SharePoint Connections [SharePoint development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

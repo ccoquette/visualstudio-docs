@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "ranges, adding to worksheets"
   - "NamedRange control, adding to worksheets"
   - "controls [Office development in Visual Studio], adding to worksheets"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

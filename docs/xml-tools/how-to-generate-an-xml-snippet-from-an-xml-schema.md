@@ -3,8 +3,8 @@ title: 'Generate an XML Snippet From an XML Schema'
 description: Learn how to use the XML editor to generate an XML snippet from an XML Schema definition language (XSD) schema.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

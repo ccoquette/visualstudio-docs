@@ -23,8 +23,8 @@ helpviewer_keywords:
   - "Sheet2 class"
   - "document-level customizations [Office development in Visual Studio], programming"
   - "application development [Office development in Visual Studio], document-level customizations"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---
