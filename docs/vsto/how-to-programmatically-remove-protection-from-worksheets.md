@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "documents [Office development in Visual Studio], document protection"
   - "document protection, removing from worksheets"
   - "Unprotect method"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

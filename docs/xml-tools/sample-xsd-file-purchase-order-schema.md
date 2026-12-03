@@ -3,8 +3,8 @@ title: 'Sample XSD File: Purchase Order Schema'
 description: View the sample XSD file for a purchase order schema that is used in various examples in the XSD Schema Designer documentation.
 ms.date: 11/04/2016
 ms.topic: sample
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

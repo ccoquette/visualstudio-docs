@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "Ribbon [Office development in Visual Studio], multiple Ribbons"
   - "toolbars [Office development in Visual Studio]"
   - "custom Ribbon, multiple Ribbons"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

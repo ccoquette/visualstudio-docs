@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "primary interop assemblies"
   - "assemblies [Office development in Visual Studio], primary interop assemblies"
   - "Office primary interop assemblies"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

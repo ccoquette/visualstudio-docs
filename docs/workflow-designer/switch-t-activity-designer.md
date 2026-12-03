@@ -6,8 +6,8 @@ ms.topic: reference
 f1_keywords:
 - System.Activities.Presentation.ModelItemKeyValuePair.UI
 - System.Activities.Statements.Switch`1.UI
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

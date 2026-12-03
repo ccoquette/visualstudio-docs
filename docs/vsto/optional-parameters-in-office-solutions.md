@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "missing field [Office development in Visual Studio]"
   - "optional parameters [Office development in Visual Studio]"
   - "parameters [Office development in Visual Studio], optional"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

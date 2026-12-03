@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "controls [Office development in Visual Studio], adding to worksheets at run time"
   - "application-level add-ins [Office development in Visual Studio], adding controls"
   - "worksheets, adding controls at run time"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

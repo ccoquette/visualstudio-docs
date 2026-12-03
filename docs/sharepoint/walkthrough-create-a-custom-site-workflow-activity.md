@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "site workflows [SharePoint development in Visual Studio]"
   - "workflow activities [SharePoint development in Visual Studio]"
   - "SharePoint development in Visual Studio, site workflows"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

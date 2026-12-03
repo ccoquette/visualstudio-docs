@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "user controls [SharePoint development in Visual Studio], creating"
   - "SharePoint development in Visual Studio, user controls"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

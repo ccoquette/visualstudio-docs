@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "Windows Forms [Office development in Visual Studio], collecting data"
   - "forms [Office development in Visual Studio], walkthroughs"
   - "worksheets [Office development in Visual Studio], collecting data"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

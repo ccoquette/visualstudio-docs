@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "controls [Office development in Visual Studio], validating data"
   - "ListObject control, new row"
   - "ListObject control, validating data"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

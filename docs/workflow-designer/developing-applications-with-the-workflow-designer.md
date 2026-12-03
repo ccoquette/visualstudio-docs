@@ -11,8 +11,8 @@ helpviewer_keywords:
 - Workflow Designer [WFD]
 - Visual Studio Workflow Designer [WFD]
 - Workflow Designer [WFD], overview
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

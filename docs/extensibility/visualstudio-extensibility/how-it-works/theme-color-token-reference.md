@@ -3,8 +3,8 @@ title: Visual Studio theme color token reference
 description: Complete reference for Visual Studio 2026 Shell and ShellInternal theme color tokens, including descriptions, usage guidance, and default values for Light, Dark, and High Contrast themes.
 ms.date: 05/05/2026
 ms.topic: reference
-ms.author: rosemalcolm
-author: nichmach
+ms.author: madsk
+author: madskristensen
 manager: mijacobs
 ms.subservice: extensibility-integration
 monikerRange: ">=vs-2022"

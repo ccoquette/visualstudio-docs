@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "formatting [Office development in Visual Studio]"
   - "documents [Office development in Visual Studio], formatting text"
   - "text [Office development in Visual Studio], formatting in documents"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

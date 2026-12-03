@@ -16,8 +16,8 @@ helpviewer_keywords:
   - "worksheets, Excel"
   - "worksheets"
   - "events [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

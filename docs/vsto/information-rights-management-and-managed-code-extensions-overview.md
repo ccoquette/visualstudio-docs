@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "documents [Office development in Visual Studio], restricted permissions"
   - "rights management [Office development in Visual Studio]"
   - "Office documents [Office development in Visual Studio, restricted permissions"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

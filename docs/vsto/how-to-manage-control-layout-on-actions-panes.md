@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "actions panes [Office development in Visual Studio], control layout"
   - "controls [Office development in Visual Studio], layout on actions panes"
   - "smart documents [Office development in Visual Studio], control layout"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "SharePoint development in Visual Studio, advanced packaging tools"
   - "SharePoint development in Visual Studio, event receivers"
   - "SharePoint development in Visual Studio, feature event receivers"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

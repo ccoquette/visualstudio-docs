@@ -3,8 +3,8 @@ title: "Workflow Designer - Migration Activity Designers"
 description: Learn how to use the Migration activity designers to call workflow 3.0/3.5 activities from a workflow that targets .NET Framework 4 or later.
 ms.date: 11/04/2016
 ms.topic: reference
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

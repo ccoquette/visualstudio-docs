@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "hidden worksheets"
   - "worksheets, hiding"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -5,8 +5,8 @@ ms.date: 11/04/2016
 ms.topic: reference
 f1_keywords:
 - vs.xmleditor.schemasdialog
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

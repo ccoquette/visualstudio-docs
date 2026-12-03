@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "dialog box launcher [Office development in Visual Studio]"
   - "Ribbon [Office development in Visual Studio], dialog box launcher"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

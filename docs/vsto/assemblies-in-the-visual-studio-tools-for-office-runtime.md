@@ -9,8 +9,8 @@ dev_langs:
   - "CSharp"
 helpviewer_keywords:
   - "Visual Studio Tools for Office runtime, assemblies"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

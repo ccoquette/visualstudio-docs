@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "Word [Office development in Visual Studio], printing documents"
   - "documents [Office development in Visual Studio], printing"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

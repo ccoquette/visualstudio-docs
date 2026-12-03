@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "ranges, styles"
   - "styles, workbook ranges"
   - "workbooks, styles"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

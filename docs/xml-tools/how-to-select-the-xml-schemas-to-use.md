@@ -3,8 +3,8 @@ title: 'Select the XML Schemas to Use'
 description: Learn how to use the the XML editor to select an XML schema from the schema cache that includes well-known XML schemas used for IntelliSense and XML document validation.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

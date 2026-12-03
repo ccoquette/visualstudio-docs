@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "Excel solutions in Visual Studio"
   - "Excel projects [Office development in Visual Studio], getting started"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

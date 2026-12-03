@@ -23,8 +23,8 @@ helpviewer_keywords:
   - "document-level customizations [Office development in Visual Studio], Windows Forms controls"
   - "Windows Forms controls [Office development in Visual Studio], about Windows Forms controls"
   - "Office applications [Office development in Visual Studio], Windows Forms"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

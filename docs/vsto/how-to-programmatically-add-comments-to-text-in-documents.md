@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "comments, adding to documents"
   - "documents [Office development in Visual Studio], adding comments"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

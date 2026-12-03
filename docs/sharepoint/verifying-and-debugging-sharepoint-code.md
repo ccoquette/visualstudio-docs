@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "IntelliTrace [SharePoint development in Visual Studio]"
   - "SharePoint development in Visual Studio, IntelliTrace"
   - "SharePoint development in Visual Studio, unit testing"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "Multilingual User Interface [Office development in Visual Studio]"
   - "localization [Office development in Visual Studio], user interface targeting"
   - "Office applications [Office development in Visual Studio], globalization"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

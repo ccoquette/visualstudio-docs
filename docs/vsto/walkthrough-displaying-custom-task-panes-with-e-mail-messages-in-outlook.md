@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "displaying custom task panes in e-mail"
   - "e-mail [Office development in Visual Studio], custom task panes displayed in"
   - "custom task panes [Office development in Visual Studio], displaying with e-mail messages"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

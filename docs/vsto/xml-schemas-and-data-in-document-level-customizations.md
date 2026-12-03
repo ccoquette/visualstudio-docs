@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "XML [Office development in Visual Studio], XML schemas"
   - "XML schemas [Office development in Visual Studio], about XML schemas and data"
   - "Office development in Visual Studio, XML"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "data binding [Office development in Visual Studio], content controls"
   - "DropDownListContentControl, binding items to a custom XML part"
   - "DatePickerContentControl, binding to a custom XML part"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

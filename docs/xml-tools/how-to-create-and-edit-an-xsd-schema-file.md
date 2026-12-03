@@ -3,8 +3,8 @@ title: Create and Edit an XSD Schema File
 description: Create and edit a new XML Schema (XSD) file in Visual Studio in a few short steps, and add more content to the XSD file.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "document protection"
   - "documents [Office development in Visual Studio], document protection"
   - "Word documents, protection"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

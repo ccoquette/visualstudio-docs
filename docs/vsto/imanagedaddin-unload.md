@@ -13,8 +13,8 @@ f1_keywords:
   - "IManagedAddin.Unload"
 helpviewer_keywords:
   - "Unload method"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

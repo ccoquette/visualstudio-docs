@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "Office development in Visual Studio, deploying solutions"
   - "ClickOnce deployment [Office development in Visual Studio], deploying solutions"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: 'Walkthrough: Using XML editor Features'
 description: Create a new XML document and associate the file with an XML schema by working with features of the XML editor in Visual Studio.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "appointments [Office development in Visual Studio]"
   - "Outlook calendars [Office development in Visual Studio], creating appointments"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

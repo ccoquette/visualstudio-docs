@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "packaging [SharePoint development in Visual Studio]"
   - "deploying [SharePoint development in Visual Studio]"
   - "SharePoint development in Visual Studio, packaging and deploying"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

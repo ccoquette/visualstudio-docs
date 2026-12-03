@@ -3,8 +3,8 @@ title: Add schema set search result nodes
 description: Learn how to add nodes that are highlighted in the XML Schema Explorer as the result of a keyword search in the workspace.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

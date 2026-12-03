@@ -16,8 +16,8 @@ dev_langs:
 helpviewer_keywords:
   - "SharePoint development in Visual Studio, project and project item templates"
   - "SharePoint development in Visual Studio, templates"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

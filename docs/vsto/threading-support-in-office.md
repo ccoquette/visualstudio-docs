@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "threading [Office development in Visual Studio]"
   - "Office applications [Office development in Visual Studio], threading support"
   - "object models [Office development in Visual Studio], threading support"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

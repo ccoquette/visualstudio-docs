@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "Business Data Connectivity service [SharePoint development in Visual Studio], reuse a model"
   - "BDC [SharePoint development in Visual Studio], import a model"
   - "BDC [SharePoint development in Visual Studio], remove a model"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

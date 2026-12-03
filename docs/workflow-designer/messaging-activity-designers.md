@@ -3,8 +3,8 @@ title: "Workflow Designer - Messaging Activity Designers"
 description: Learn how to use Messaging activity designers to create and configure messaging activities that send and receive Windows Communication Foundation (WCF) messages.
 ms.date: 11/04/2016
 ms.topic: reference
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

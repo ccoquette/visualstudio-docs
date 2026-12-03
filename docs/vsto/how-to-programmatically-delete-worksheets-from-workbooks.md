@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "workbooks, deleting worksheets"
   - "worksheets, deleting"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

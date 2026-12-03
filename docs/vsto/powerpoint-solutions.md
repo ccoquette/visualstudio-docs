@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "projects [Office development in Visual Studio], PowerPoint"
   - "PowerPoint [Office development in Visual Studio]"
   - "Office projects [Office development in Visual Studio], PowerPoint"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

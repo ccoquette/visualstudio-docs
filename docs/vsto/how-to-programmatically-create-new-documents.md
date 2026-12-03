@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "templates [Office development in Visual Studio], custom document"
   - "Word [Office development in Visual Studio], creating documents"
   - "documents [Office development in Visual Studio], creating"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: Evaluate an XPath expression while debugging
 ms.date: 03/05/2019
 description: Learn how to evaluate XPath expressions by using the QuickWatch window during debugging.
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

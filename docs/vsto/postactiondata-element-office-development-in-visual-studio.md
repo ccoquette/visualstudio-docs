@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "<postActionData> element"
   - "application manifests [Office development in Visual Studio], <postActionData> element"
   - "postActionData element"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

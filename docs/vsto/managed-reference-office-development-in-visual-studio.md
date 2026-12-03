@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "reference [Office development in Visual Studio], 2007 Microsoft Office system"
   - "Office development in Visual Studio, reference"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

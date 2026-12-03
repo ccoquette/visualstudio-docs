@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "application manifests [Office development in Visual Studio], <customHostSpecified> element"
   - "<customHostSpecified> element"
   - "customHostSpecified element"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

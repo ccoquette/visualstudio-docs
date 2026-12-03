@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "deploying applications [Office development in Visual Studio], Publish Wizard"
   - "Office applications [Office development in Visual Studio], Publish Wizard"
   - "Publish Wizard, Office solutions"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

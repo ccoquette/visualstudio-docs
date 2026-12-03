@@ -19,8 +19,8 @@ helpviewer_keywords:
   - "SharePoint development in Visual Studio, packaging"
   - "SharePoint development in Visual Studio, troubleshooting"
   - "SharePoint development in Visual Studio, deployment conflict resolution"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

@@ -3,8 +3,8 @@ title: Execute an XSLT transformation
 description: Use the XML editor to associate an XSLT style sheet with an XML document, perform an XSLT transformation, and view the output.
 ms.date: 03/05/2019
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

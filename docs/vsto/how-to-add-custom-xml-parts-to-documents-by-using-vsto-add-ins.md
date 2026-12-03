@@ -15,8 +15,8 @@ helpviewer_keywords:
   - "custom XML parts [Office development in Visual Studio], adding"
   - "documents [Office development in Visual Studio], custom XML parts"
   - "application-level add-ins [Office development in Visual Studio], custom XML parts"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

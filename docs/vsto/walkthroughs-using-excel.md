@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "walkthroughs [Office development in Visual Studio], Excel"
   - "Excel [Office development in Visual Studio], walkthroughs"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

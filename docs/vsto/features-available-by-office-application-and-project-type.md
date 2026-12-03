@@ -16,8 +16,8 @@ helpviewer_keywords:
   - "Office projects [Office development in Visual Studio], features available"
   - "add-ins [Office development in Visual Studio]"
   - "form regions [Office development in Visual Studio], features available"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

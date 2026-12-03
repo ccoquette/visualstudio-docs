@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "Globals class, Ribbon"
   - "Ribbon [Office development in Visual Studio], accessing"
   - "RibbonManager class"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "managed controls, resizing"
   - "worksheets, resizing"
   - "Windows Forms controls [Office development in Visual Studio], resizing"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

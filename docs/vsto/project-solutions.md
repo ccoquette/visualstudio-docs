@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "templates [Office development in Visual Studio], Project"
   - "Office projects [Office development in Visual Studio], Project"
   - "solutions [Office development in Visual Studio], Project"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

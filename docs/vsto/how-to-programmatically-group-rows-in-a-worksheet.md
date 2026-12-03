@@ -16,8 +16,8 @@ helpviewer_keywords:
   - "worksheets, ungrouping rows and columns"
   - "rows [Office development in Visual Studio], ungrouping"
   - "columns [Office development in Visual Studio], ungrouping"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

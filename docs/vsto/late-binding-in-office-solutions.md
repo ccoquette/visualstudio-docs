@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "types [Office development in Visual Studio], casting"
   - "automation [Office development in Visual Studio], casting objects"
   - "casting, object to specific type"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

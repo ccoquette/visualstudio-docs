@@ -3,8 +3,8 @@ title: XML Schema Designer Start View
 description: Learn about the commands that are available in the Start View of the XML Schema (XSD) Designer.
 ms.date: 11/04/2016
 ms.topic: reference
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

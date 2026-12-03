@@ -8,8 +8,8 @@ dev_langs:
   - "CSharp"
 helpviewer_keywords:
   - "form regions [Office development in Visual Studio], creating"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

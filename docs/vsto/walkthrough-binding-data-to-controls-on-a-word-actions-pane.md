@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "data binding [Office development in Visual Studio], actions panes"
   - "actions panes [Office development in Visual Studio], binding controls"
   - "smart documents [Office development in Visual Studio], data binding"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

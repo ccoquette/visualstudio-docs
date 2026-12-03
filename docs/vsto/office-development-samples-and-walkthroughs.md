@@ -16,8 +16,8 @@ helpviewer_keywords:
   - "application development [Office development in Visual Studio], samples"
   - "sample applications [Office development in Visual Studio]"
   - "examples [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

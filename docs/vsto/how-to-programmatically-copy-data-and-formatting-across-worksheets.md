@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "formatting [Office development in Visual Studio]"
   - "data [Office development in Visual Studio], copying across worksheets"
   - "copying data, Office development in Visual Studio"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

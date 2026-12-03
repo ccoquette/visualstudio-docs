@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "Office development in Visual Studio, multiple Office versions"
   - "Office solutions [Office development in Visual Studio]"
   - "multiple Office versions"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

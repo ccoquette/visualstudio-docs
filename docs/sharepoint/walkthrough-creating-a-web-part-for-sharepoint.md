@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "Web Parts [SharePoint development in Visual Studio], developing"
   - "Web Parts [SharePoint development in Visual Studio], creating"
   - "Web Parts [SharePoint development in Visual Studio], designing"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

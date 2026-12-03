@@ -19,8 +19,8 @@ helpviewer_keywords:
   - "customizing the Ribbon, defining behavior"
   - "Ribbon [Office development in Visual Studio], customizing"
   - "customizing the Ribbon, displaying"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

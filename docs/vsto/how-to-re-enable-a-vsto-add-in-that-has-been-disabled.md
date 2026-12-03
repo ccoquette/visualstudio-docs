@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "disabled add-ins"
   - "add-ins [Office development in Visual Studio], disabled"
   - "add-ins [Office development in Visual Studio], enabling"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "meeting requests [Office development in Visual Studio]"
   - "appointments [Office development in Visual Studio]"
   - "calendars [Office development in Visual Studio], meeting requests"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---
