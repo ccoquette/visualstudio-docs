@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "Office development in Visual Studio, about developing solutions"
   - "solutions [Office development in Visual Studio], developing"
   - "Office solutions [Office development in Visual Studio], developing"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

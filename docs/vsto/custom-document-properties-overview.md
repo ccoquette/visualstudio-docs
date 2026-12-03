@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "Office documents [Office development in Visual Studio], custom properties"
   - "_AssemblyLocation property"
   - "_AssemblyName property"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "primary interop assemblies, Office"
   - "Office development in Visual Studio, about developing solutions"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

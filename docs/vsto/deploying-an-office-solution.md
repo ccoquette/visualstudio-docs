@@ -19,8 +19,8 @@ helpviewer_keywords:
   - "Office solutions [Office development in Visual Studio], deploying"
   - "deploying applications [Office development in Visual Studio], troubleshooting"
   - "solutions [Office development in Visual Studio], deploying Office solutions (2007 system)"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

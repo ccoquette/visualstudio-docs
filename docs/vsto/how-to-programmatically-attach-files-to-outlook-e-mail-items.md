@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "e-mail [Office development in Visual Studio], attachments"
   - "mail items [Office development in Visual Studio], attachments"
   - "attachments [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

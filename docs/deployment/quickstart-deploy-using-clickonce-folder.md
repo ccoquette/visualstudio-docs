@@ -5,8 +5,8 @@ ms.date: 02/25/2026
 ms.topic: quickstart
 helpviewer_keywords:
   - "deployment, local folder, ClickOnce"
-author: john-hart
-ms.author: JohnHart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: deployment
 monikerRange: '>= vs-2022'

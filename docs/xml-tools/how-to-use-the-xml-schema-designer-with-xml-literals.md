@@ -3,8 +3,8 @@ title: 'Use the XML Schema Designer with XML Literals'
 description: Learn how to use the XML Schema Designer to view a schema associated with an XML literal in a Visual Basic project.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 dev_langs:

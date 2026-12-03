@@ -12,8 +12,8 @@ f1_keywords:
   - "IManagedAddIn.Load"
   - "Load"
 helpviewer_keywords:
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

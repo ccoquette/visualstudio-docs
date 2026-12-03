@@ -26,8 +26,8 @@ helpviewer_keywords:
   - "ThisAddin_Startup"
   - "events [Office development in Visual Studio]"
   - "ThisAddIn_Shutdown"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

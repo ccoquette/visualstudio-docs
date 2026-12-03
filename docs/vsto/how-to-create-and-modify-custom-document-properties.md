@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "custom document properties"
   - "documents [Office development in Visual Studio], properties"
   - "document properties [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "ranges, comments"
   - "worksheets, comments"
   - "comments, worksheets"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

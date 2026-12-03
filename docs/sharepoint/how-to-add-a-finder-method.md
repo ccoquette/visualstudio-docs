@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "Business Data Connectivity service [SharePoint development in Visual Studio], Finder method"
   - "Business Data Connectivity service [SharePoint development in Visual Studio], get entities"
   - "BDC [SharePoint development in Visual Studio], Finder method"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

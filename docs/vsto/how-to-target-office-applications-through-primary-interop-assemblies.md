@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "Office primary interop assemblies in Visual Studio, adding references to"
   - "Office applications [Office development in Visual Studio], automating"
   - "application development [Office development in Visual Studio], automating"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

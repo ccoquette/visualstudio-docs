@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "Business Data Connectivity service [SharePoint development in Visual Studio], adding entity instances"
   - "BDC [SharePoint development in Visual Studio], adding entities"
   - "Business Data Connectivity service [SharePoint development in Visual Studio], Creator"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

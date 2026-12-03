@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "workbooks, closing"
   - "Excel [Office development in Visual Studio], closing workbooks"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

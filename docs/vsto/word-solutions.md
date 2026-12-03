@@ -22,8 +22,8 @@ helpviewer_keywords:
   - "user interfaces [Office development in Visual Studio], Word"
   - "Office documents [Office development in Visual Studio, Word"
   - "document-level customizations [Office development in Visual Studio], Word"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

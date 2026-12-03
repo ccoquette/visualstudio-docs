@@ -3,8 +3,8 @@ title: "Workflow Designer - Transaction Activity Designers"
 description: Learn how you can use Transaction activity designers to create and configure transactional activities such as compensate and confirm.
 ms.date: 11/04/2016
 ms.topic: reference
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

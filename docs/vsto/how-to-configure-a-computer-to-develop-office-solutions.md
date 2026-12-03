@@ -10,8 +10,8 @@ dev_langs:
 helpviewer_keywords:
   - "prerequisites [Office development in Visual Studio]"
   - "Office development in Visual Studio, installing tools"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

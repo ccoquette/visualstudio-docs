@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "managed code extensions [Office development in Visual Studio], removing"
   - "documents [Office development in Visual Studio], managed code extensions"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: "Workflow Designer - Primitives Activity Designers"
 description: Learn how to use the Primitives activity designers to create and configure various activities in the System.Activities.Statements namespace.
 ms.date: 11/04/2016
 ms.topic: reference
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

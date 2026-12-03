@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "data [Office development in Visual Studio], updating a data source from a document"
   - "host controls [Office development in Visual Studio], data source updates"
   - "Office documents [Office development in Visual Studio, data sources"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

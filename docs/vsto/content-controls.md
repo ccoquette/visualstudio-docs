@@ -34,8 +34,8 @@ helpviewer_keywords:
   - "custom XML parts, content controls"
   - "templates [Office development in Visual Studio], content controls"
   - "BuildingBlockGalleryContentControl class"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

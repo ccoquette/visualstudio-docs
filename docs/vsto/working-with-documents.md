@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "Office documents [Office development in Visual Studio, common tasks"
   - "documents [Office development in Visual Studio], common tasks"
   - "Word [Office development in Visual Studio], document common tasks"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

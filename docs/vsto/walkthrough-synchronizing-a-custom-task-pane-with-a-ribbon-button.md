@@ -19,8 +19,8 @@ helpviewer_keywords:
   - "hiding custom task panes"
   - "task panes [Office development in Visual Studio], creating"
   - "task panes [Office development in Visual Studio], synchronizing with Ribbon button"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

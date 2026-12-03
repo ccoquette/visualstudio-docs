@@ -3,8 +3,8 @@ title: Set breakpoints in workflows
 description: Learn how to use the Workflow Designer to set breakpoints on your graphical workflows as you would in Visual Basic or C# code.
 ms.date: 11/26/2025
 ms.topic: how-to
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

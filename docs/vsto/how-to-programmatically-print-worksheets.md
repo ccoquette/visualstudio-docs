@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "printing [Office development in Visual Studio], worksheets"
   - "worksheets, printing"
   - "print preview, worksheets"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: Workflow Designer - Control Flow Activity Designers
 description: Learn about Control Flow Activity Designers, which are system-provided activities used to control the flow within a workflow.
 ms.date: 11/04/2016
 ms.topic: reference
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

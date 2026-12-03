@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "document protection, removing from workbooks"
   - "document protection, adding to workbooks"
   - "workbooks, protecting"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

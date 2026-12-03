@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "Windows Forms controls [Office development in Visual Studio], Excel"
   - "Excel [Office development in Visual Studio], Windows Forms controls"
   - "controls [Office development in Visual Studio], Window Forms controls"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

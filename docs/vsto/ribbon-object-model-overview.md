@@ -8,8 +8,8 @@ dev_langs:
   - "CSharp"
 helpviewer_keywords:
   - "Ribbon [Office development in Visual Studio], object model"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

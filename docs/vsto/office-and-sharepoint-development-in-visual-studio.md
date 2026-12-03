@@ -17,8 +17,8 @@ helpviewer_keywords:
   - "programming [Office development in Visual Studio]"
   - "VSTO, see Office development in Visual Studio"
   - "Office, development with Visual Studio"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

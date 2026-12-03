@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "documents [Office development in Visual Studio], adding headers"
   - "documents [Office development in Visual Studio], adding footers"
   - "footers, adding to documents"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

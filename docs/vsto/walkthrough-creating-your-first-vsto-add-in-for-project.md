@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "Office development in Visual Studio, creating your first project"
   - "Project [Office development in Visual Studio], creating your first project"
   - "add-ins [Office development in Visual Studio], creating your first project"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "VBA code, managed code extensions"
   - "managed code extensions [Office development in Visual Studio], VBA compared to"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

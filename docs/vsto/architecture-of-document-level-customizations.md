@@ -15,8 +15,8 @@ helpviewer_keywords:
   - "document-level customizations [Office development in Visual Studio]"
   - "AddInLoader.dll"
   - "architecture [Office development in Visual Studio], document-level customizations"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

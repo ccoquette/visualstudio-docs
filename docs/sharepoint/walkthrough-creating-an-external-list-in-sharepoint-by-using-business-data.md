@@ -15,8 +15,8 @@ helpviewer_keywords:
   - "BDC [SharePoint development in Visual Studio], entity backed list"
   - "Business Data Connectivity service [SharePoint development in Visual Studio], entity backed list"
   - "Business Data Connectivity service [SharePoint development in Visual Studio], external list"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

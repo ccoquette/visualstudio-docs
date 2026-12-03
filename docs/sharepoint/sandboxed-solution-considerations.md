@@ -14,8 +14,8 @@ helpviewer_keywords:
   - "sandboxed solutions [SharePoint development in Visual Studio]"
   - "SharePoint development in Visual Studio, farm solutions"
   - "farm solutions [SharePoint development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

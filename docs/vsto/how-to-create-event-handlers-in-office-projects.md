@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "event handlers [Office development in Visual Studio]"
   - "Visual C# [Office development in Visual Studio], event handlers"
   - "events [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

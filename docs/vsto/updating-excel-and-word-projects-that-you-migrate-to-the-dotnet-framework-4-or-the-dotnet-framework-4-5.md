@@ -9,8 +9,8 @@ dev_langs:
   - "CSharp"
 helpviewer_keywords:
   - "Office projects [Office development in Visual Studio], migrating to .NET Framework 4"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

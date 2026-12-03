@@ -3,8 +3,8 @@ title: Edit XML Files with the XML editor
 ms.date: 11/04/2016
 description: Explore how to use the XML editor in Visual Studio to edit many different file types, including files that contain XML or DTD content.
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

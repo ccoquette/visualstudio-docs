@@ -13,8 +13,8 @@ helpviewer_keywords:
   - "Bookmark control, data binding"
   - "Bookmark control, events"
   - "Bookmark control"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

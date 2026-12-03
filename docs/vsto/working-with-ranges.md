@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "worksheets, ranges"
   - "ranges, common tasks"
   - "workbooks, ranges"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

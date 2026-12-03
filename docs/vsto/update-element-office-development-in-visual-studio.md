@@ -10,8 +10,8 @@ helpviewer_keywords:
   - "update element"
   - "<update> element"
   - "application manifests [Office development in Visual Studio], <update> element"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

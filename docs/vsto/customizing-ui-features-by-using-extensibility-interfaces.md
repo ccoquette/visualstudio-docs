@@ -17,8 +17,8 @@ helpviewer_keywords:
   - "FormRegionStartup interface"
   - "add-ins [Office development in Visual Studio], extensibility interfaces"
   - "extensibility interfaces [Office development in Visual Studio]"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

@@ -3,8 +3,8 @@ title: 'Create XML Snippets'
 description: Learn how to use the XML editor in Visual Studio to create XML snippets that allow you to build XML files more quickly.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

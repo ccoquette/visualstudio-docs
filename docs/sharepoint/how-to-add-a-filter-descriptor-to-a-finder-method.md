@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "Business Data Connectivity service [SharePoint development in Visual Studio], add a filter"
   - "BDC [SharePoint development in Visual Studio], add a filter"
   - "BDC [SharePoint development in Visual Studio], filter descriptors"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

@@ -9,8 +9,8 @@ dev_langs:
 helpviewer_keywords:
   - "ranges, extending"
   - "documents [Office development in Visual Studio], extending ranges"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: office-development
 ---

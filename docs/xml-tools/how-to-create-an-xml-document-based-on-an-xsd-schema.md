@@ -3,8 +3,8 @@ title: 'Create an XML Document Based on an XSD Schema'
 description: Use the Generate Sample XML feature to create an XML document based on an XSD schema and confirm the use of various constructs in your schema.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

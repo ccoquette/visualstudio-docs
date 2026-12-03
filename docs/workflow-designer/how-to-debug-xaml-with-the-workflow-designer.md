@@ -3,8 +3,8 @@ title: 'Workflow Designer: Debug XAML'
 description: Learn how workflows are defined in terms of XAML and how to debug XAML with the Workflow Designer.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

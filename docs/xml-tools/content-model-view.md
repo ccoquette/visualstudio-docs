@@ -3,8 +3,8 @@ title: XML Schema Designer Content Model View
 description: Learn about the Content Model View in the XAML Schema Designer that provides a graphic representation of local and global schema nodes and their components.
 ms.date: 11/04/2016
 ms.topic: reference
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

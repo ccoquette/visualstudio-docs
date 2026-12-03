@@ -3,8 +3,8 @@ title: Sorting, filtering, and grouping
 description: Learn about the options that are available through the Sorting, Filtering, and Grouping Options menu on the XML Schema Explorer toolbar.
 ms.date: 11/04/2016
 ms.topic: concept-article
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

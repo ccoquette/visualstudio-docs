@@ -12,8 +12,8 @@ helpviewer_keywords:
   - "SharePoint development in Visual Studio, application pages"
   - "application pages [SharePoint development in Visual Studio], developing"
   - "application pages [SharePoint development in Visual Studio], creating"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---
