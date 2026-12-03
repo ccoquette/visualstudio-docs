@@ -11,8 +11,8 @@ dev_langs:
 helpviewer_keywords:
   - "security [SharePoint development in Visual Studio]"
   - "SharePoint development in Visual Studio, security"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

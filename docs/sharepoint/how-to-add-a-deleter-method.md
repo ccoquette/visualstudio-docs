@@ -15,8 +15,8 @@ helpviewer_keywords:
   - "Business Data Connectivity service [SharePoint development in Visual Studio], deleting entity instances"
   - "Business Data Connectivity service [SharePoint development in Visual Studio], deleting data"
   - "Business Data Connectivity service [SharePoint development in Visual Studio], removing data"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

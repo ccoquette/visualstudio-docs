@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "tokens [SharePoint development in Visual Studio]"
   - "replaceable parameters [SharePoint development in Visual Studio]"
   - "SharePoint development in Visual Studio, replaceable parameters"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

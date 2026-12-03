@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "BDC [SharePoint development in Visual Studio], creating a model"
   - "Business Data Connectivity service [SharePoint development in Visual Studio], creating a model"
   - "SharePoint development in Visual Studio, Business Data Connectivity service"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

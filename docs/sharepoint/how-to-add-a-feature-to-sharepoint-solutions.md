@@ -8,8 +8,8 @@ dev_langs:
   - "CSharp"
 helpviewer_keywords:
   - "SharePoint development in Visual Studio, features"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---

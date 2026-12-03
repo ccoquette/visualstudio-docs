@@ -11,8 +11,8 @@ helpviewer_keywords:
   - "BDC [SharePoint development in Visual Studio], parameter types"
   - "BDC [SharePoint development in Visual Studio], type descriptor"
   - "Business Data Connectivity service [SharePoint development in Visual Studio], parameter types"
-author: John-Hart
-ms.author: johnhart
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: sharepoint-development
 ---
