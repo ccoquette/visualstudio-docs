@@ -3,8 +3,8 @@ title: "Modernize Visual Studio theme colors for extensions"
 description: "Learn how to migrate Visual Studio themes from the legacy token-based system to the streamlined color system introduced in Visual Studio 2026."
 ms.date: 04/01/2026
 ms.topic: how-to
-ms.author: rosemalcolm
-author: ghogen
+ms.author: madsk
+author: madskristensen
 manager: mijacobs
 ms.subservice: extensibility-integration
 monikerRange: ">=vs-2022"
