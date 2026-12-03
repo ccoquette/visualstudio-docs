@@ -3,8 +3,8 @@ title: "Use Search in the Workflow Designer"
 description: Learn how to search within the Workflow Designer to find items by keyword so you can facilitate creating larger, more complex workflows.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---

@@ -6,8 +6,8 @@ ms.topic: how-to
 helpviewer_keywords:
 - Workflow Designer, creating a workflow project
 - creating a workflow project
-author: sayedihashimi
-ms.author: sayedha
+author: madskristensen
+ms.author: madsk
 ms.manager:  timheuer
 ms.subservice: workflow-designer
 ---
