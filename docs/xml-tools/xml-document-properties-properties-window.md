@@ -3,8 +3,8 @@ title: XML Document Properties, Properties Window
 description: Learn about the XML document properties in the Properties window that provide basic information about the active document in the XML editor.
 ms.date: 03/05/2019
 ms.topic: reference
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

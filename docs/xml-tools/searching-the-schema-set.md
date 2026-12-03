@@ -3,8 +3,8 @@ title: XML Schema Explorer - search the schema set
 description: Learn how to do a keyword search and schema-specific search of the schema set in the XML Schema Explorer.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

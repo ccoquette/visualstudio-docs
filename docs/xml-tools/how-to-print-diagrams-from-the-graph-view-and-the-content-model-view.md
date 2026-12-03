@@ -3,8 +3,8 @@ title: Print diagrams
 description: Learn how to print a diagram from the Graph View or the Content Model View of the XML Schema Designer.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

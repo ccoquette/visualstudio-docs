@@ -3,8 +3,8 @@ title: XML Schema Designer Workspace
 description: Learn about the Start, Graph, and Content model views in the XML Schema Designer (XSD Designer) workspace in Visual Studio.
 ms.date: 11/04/2016
 ms.topic: concept-article
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

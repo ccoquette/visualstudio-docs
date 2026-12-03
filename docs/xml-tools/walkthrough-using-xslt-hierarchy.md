@@ -3,8 +3,8 @@ title: 'Walkthrough: Using XSLT Hierarchy'
 description: Learn how to debug in a referenced style sheet using the the XSLT Hierarchy tool in Visual Studio by following the steps in this walkthrough.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

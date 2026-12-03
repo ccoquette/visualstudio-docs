@@ -3,8 +3,8 @@ title: Add nodes to workspace from Start View
 description: Learn how to add nodes to the XML Schema Designer workspace by using commands in the Start View.
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

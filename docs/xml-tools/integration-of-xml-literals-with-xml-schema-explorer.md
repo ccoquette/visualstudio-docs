@@ -3,8 +3,8 @@ title: Integration of XML Literals with XML Schema Explorer
 description: Learn how to use support for XML literals in the XML Schema Explorer in Visual Studio to integrate XML fragments directly into your Visual Basic code.
 ms.date: 11/04/2016
 ms.topic: concept-article
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

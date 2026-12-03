@@ -3,8 +3,8 @@ title: Debug XSLT style sheets
 description: Learn how to use the XSLT debugger in Visual Studio to debug an XSLT style sheet by following the steps in this walkthrough.
 ms.date: 03/05/2019
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

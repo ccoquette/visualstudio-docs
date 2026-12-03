@@ -3,8 +3,8 @@ title: Get an overview of a schema set
 description: 'XML Schema Designer: Learn how to use the Graph View in the XML Schema Explorer to see a high-level view of the nodes in a schema set and the relationships between the nodes.'
 ms.date: 11/04/2016
 ms.topic: how-to
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---

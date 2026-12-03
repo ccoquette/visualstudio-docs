@@ -3,8 +3,8 @@ title: XML Schema Designer Graph View
 description: Learn about the Graph View in the XML Schema Designer that provides a graphic representation of global schema nodes and the relationships between the nodes.
 ms.date: 11/04/2016
 ms.topic: reference
-author: dzsquared
-ms.author: drskwier
+author: madskristensen
+ms.author: madsk
 
 ms.subservice: xml-tools
 ---
