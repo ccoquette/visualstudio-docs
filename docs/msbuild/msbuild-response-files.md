@@ -37,6 +37,8 @@ You can use the syntax `%MSBuildThisFileDirectory%` in a *Directory.Build.rsp* f
 
 ## Disabling response files
 
+MSBuild still reads its default response files when you pass a binary log (`.binlog`) instead of a project or solution. Options in those files can affect log replay even though MSBuild does not run a build.
+
 To disable automatically processing the default response files *MSBuild.rsp* and *Directory.Build.rsp* in a particular invocation of MSBuild, use the command-line option `-noAutoResponse`. Any response files referenced explicitly using the @-syntax on the command-line are still processed. See [MSBuild command line reference](msbuild-command-line-reference.md). 
 
 ## See also
