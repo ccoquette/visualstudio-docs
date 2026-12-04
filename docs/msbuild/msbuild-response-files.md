@@ -16,6 +16,7 @@ author: baronfel
 ms.author: chethusk
 
 ms.subservice: msbuild
+ai-usage: ai-generated
 ---
 # MSBuild response files
 
